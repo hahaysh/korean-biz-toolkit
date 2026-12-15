@@ -1,0 +1,24 @@
+version: 1
+name: korean-biz-toolkit
+description: >-
+  Korean business facts for AI agents: public holidays and 대체공휴일, 영업일 계산,
+  일금 …원정 amount wording, 사업자등록번호 check digits, 평·근·되 unit conversion and
+  부가가치세 splitting. No API keys, no network, no personal data.
+runtime: python
+entry: src/korean_biz_toolkit/server.py
+
+build:
+  install: uv sync --frozen --no-dev
+
+startCommand:
+  type: http
+  command: .venv/bin/python -m korean_biz_toolkit.server
+
+configSchema:
+  source: code
+
+# No secrets and no per-user credentials: every answer is computed locally, so a
+# subscriber never brings a key. MCPize's gateway handles metering, subscriptions
+# and x402. The server reads PORT (set by the platform) and serves:
+#   GET  /health   -> {"status":"ok"}
+#   POST /mcp      -> Streamable HTTP MCP endpoint (stateless by default)

@@ -1,0 +1,57 @@
+[project]
+name = "korean-biz-toolkit"
+version = "0.1.0"
+description = "Korean business toolkit MCP server: public holidays, business-day math, Korean amount wording, business-number validation, unit conversion and VAT — for AI agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "SungHo You (WaglNet)" }]
+keywords = ["mcp", "korea", "korean", "business-day", "holiday", "vat", "invoice", "model-context-protocol"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Office/Business",
+]
+dependencies = [
+  "korean-lunar-calendar>=0.4.0",
+  "mcp>=1.19.0",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.3",
+  "pytest-asyncio>=0.24",
+  "httpx>=0.27",
+]
+
+[project.scripts]
+korean-biz-toolkit = "korean_biz_toolkit.server:main"
+korean-biz-toolkit-http = "korean_biz_toolkit.server:main_http"
+
+[project.urls]
+Homepage = "https://github.com/hahaysh/korean-biz-toolkit"
+Repository = "https://github.com/hahaysh/korean-biz-toolkit"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/korean_biz_toolkit"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]

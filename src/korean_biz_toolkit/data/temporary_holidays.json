@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-15",
+  "description": "Election days and temporary public holidays that a rule engine cannot derive. Every entry is a day the Government designated through the 국무회의 and published in the 관보. Add new entries only with a source.",
+  "entries": [
+    {
+      "date": "2022-03-09",
+      "name": "제20대 대통령선거일",
+      "kind": "election",
+      "article": "제2조 제10의2호",
+      "source": "중앙선거관리위원회 선거일정 (임기만료에 의한 선거)"
+    },
+    {
+      "date": "2022-06-01",
+      "name": "제8회 전국동시지방선거일",
+      "kind": "election",
+      "article": "제2조 제10의2호",
+      "source": "중앙선거관리위원회 선거일정 (임기만료에 의한 선거)"
+    },
+    {
+      "date": "2023-10-02",
+      "name": "임시공휴일",
+      "kind": "temporary",
+      "article": "제2조 제11호",
+      "source": "인사혁신처 보도자료 2023-09-05 (10월 2일 임시공휴일 지정 국무회의 의결)"
+    },
+    {
+      "date": "2024-04-10",
+      "name": "제22대 국회의원선거일",
+      "kind": "election",
+      "article": "제2조 제10의2호",
+      "source": "중앙선거관리위원회 선거일정 (임기만료에 의한 선거)"
+    },
+    {
+      "date": "2024-10-01",
+      "name": "임시공휴일(국군의 날)",
+      "kind": "temporary",
+      "article": "제2조 제11호",
+      "source": "인사혁신처 보도자료 2024-09-03 (국군의 날 임시공휴일 지정)"
+    },
+    {
+      "date": "2025-01-27",
+      "name": "임시공휴일",
+      "kind": "temporary",
+      "article": "제2조 제11호",
+      "source": "인사혁신처 보도자료 2025-01-14 (1월 27일 임시공휴일 지정 국무회의 의결)"
+    },
+    {
+      "date": "2025-06-03",
+      "name": "제21대 대통령선거일",
+      "kind": "temporary",
+      "article": "제2조 제11호",
+      "source": "인사혁신처공고 제2025-133호 (2025-04-08 관보) — 궐위 선거로 임시공휴일 지정"
+    },
+    {
+      "date": "2026-06-03",
+      "name": "제9회 전국동시지방선거일",
+      "kind": "election",
+      "article": "제2조 제10의2호",
+      "source": "중앙선거관리위원회 선거일정 (임기만료에 의한 선거)"
+    }
+  ]
+}

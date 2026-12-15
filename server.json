@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.hahaysh/korean-biz-toolkit",
+  "description": "Korean business facts for AI agents: public holidays and substitute holidays, working-day maths, 일금 …원정 amount wording, 사업자등록번호 check digits, 평·근·되 conversions and VAT splitting. No API keys.",
+  "repository": {
+    "url": "https://github.com/hahaysh/korean-biz-toolkit",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/hahaysh/korean-biz-toolkit",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "korean-biz-toolkit",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
