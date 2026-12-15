@@ -141,7 +141,8 @@ The package is ready for [MCPize](https://mcpize.com) paid hosting
 ## License
 
 MIT — free to self-host, fork and embed. A hosted, SLA-backed version is the
-thing being sold, not the code. See [LICENSE](LICENSE).
+thing being sold, not the code. See [LICENSE](LICENSE); data provenance and the
+"not legal or tax advice" notice are in [NOTICE.md](NOTICE.md).
 
 ---
 

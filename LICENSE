@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The holiday output is derived from Korean statutes and public data (see
-docs/DATA_SOURCES.md). Statutory text is not subject to copyright
-(저작권법 제7조). The lunar-solar conversion table is provided by
-korean-lunar-calendar (MIT). Results are informational and are not legal,
-tax or accounting advice.
